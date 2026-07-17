@@ -12,7 +12,7 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>가위바위보 배틀로얄킹</title>
+    <title>RPS Battle Royale King</title>
     <!-- Google Fonts for modern aesthetics -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -231,6 +231,7 @@
             animation: textGradient 6s ease infinite;
             filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.4));
             letter-spacing: -1px;
+            line-height: 1.2;
         }
 
         @keyframes textGradient {
@@ -1077,10 +1078,10 @@
             <div class="lobby-header">
                 <div class="lobby-title-container">
                     <img src="1.png" class="floating-title-img img-muk" alt="주먹">
-                    <h1>가위바위보 배틀로얄</h1>
+                    <h1>가위바위보<br>배틀로얄킹</h1>
                     <img src="3.png" class="floating-title-img img-ppa" alt="보">
                 </div>
-                <div class="sub-title">CLASSROOM BATTLE ROYALE</div>
+                <div class="sub-title">공정하게 뽑는다!</div>
             </div>
 
             <!-- Student Names or Count input -->
@@ -1456,8 +1457,8 @@
                 registerLabel: "학생 등록 (번호 또는 이름 입력)"
             },
             en: {
-                title: "RPS Battle Royale King",
-                subTitle: "CLASSROOM BATTLE ROYALE KING",
+                title: "RPS<br>Battle Royale King",
+                subTitle: "Fair and Square Selection!",
                 placeholder: `Enter names separated by commas (,) or newlines (Enter), or enter the total number of players (e.g. 24).\n(If left empty, the game starts with the selected 'Players at Once' count, assigned automatically as Player 1 to 12 from the left.)`,
                 setupPlayers: "Players at Once (2 ~ 12)",
                 setupMission: "Target Mission Option",
@@ -1576,7 +1577,7 @@
             
             // Title
             const titleEl = document.querySelector('.lobby-header h1');
-            if (titleEl) titleEl.textContent = t.title;
+            if (titleEl) titleEl.innerHTML = t.title;
 
             // Subtitle
             const subTitleEl = document.querySelector('.sub-title');
